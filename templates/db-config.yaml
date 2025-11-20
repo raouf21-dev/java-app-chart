@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Values.configName}}
+data:
+  host: {{ .Values.configmap.db_host }}
+  port: {{ .Values.configmap.db_port }}
+
